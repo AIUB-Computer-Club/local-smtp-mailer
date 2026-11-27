@@ -143,4 +143,4 @@ local-smtp-mailer/
 
 ## License
 
-This project is licensed under the MIT License - authored by the AIUB Computer Club (ACC) Dev Team.
+This project is licensed under the MIT License - authored by the AIUB Computer Club (ACC) R&D Team.
