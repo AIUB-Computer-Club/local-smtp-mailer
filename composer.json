@@ -1,0 +1,40 @@
+{
+    "name": "aiub-computer-club/local-smtp-mailer",
+    "description": "Zero-dependency PHP socket mailer and WordPress drop-in fix for servers where native mail() is disabled.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "AIUB Computer Club (ACC) Dev Team",
+            "email": "accdevelopmentteam@gmail.com",
+            "homepage": "https://aiubcc.org"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "AIUBCC\\Mailer\\": "src/"
+        },
+        "files": [
+            "src/helpers.php"
+        ]
+    },
+    "keywords": [
+        "php",
+        "smtp",
+        "mailer",
+        "wordpress",
+        "cpanel",
+        "exim",
+        "postfix",
+        "socket",
+        "disable-functions",
+        "php-mail-fix"
+    ],
+    "support": {
+        "issues": "https://github.com/AIUB-Computer-Club/local-smtp-mailer/issues",
+        "source": "https://github.com/AIUB-Computer-Club/local-smtp-mailer"
+    }
+}
